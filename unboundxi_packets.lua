@@ -1,0 +1,28 @@
+return {
+    fromGame = {
+        zoneEntered = 0x00A,
+        zoneLeft = 0x00B,
+        jobLevels = 0x01B,
+        bagsLoaded = 0x01D,
+        bagItemQuantity = 0x01E,
+        bagItemBasic = 0x01F,
+        bagItemDetails = 0x020,
+        npcMenuOpened = 0x034,
+        jobExtras = 0x044,
+        keyItems = 0x055,
+        questAndMissionLog = 0x056,
+        conquestStatus = 0x05E,
+        unlockStatus = 0x063,
+        merits = 0x08C,
+        spellList = 0x0AA,
+        abilityList = 0x0AC,
+        currencies = 0x113,
+    },
+    fromPlayer = {
+        position = 0x015,
+        tradeWithNpc = 0x036,
+        npcMenuFinished = 0x05B,
+        npcMenuWarp = 0x05C,
+        currenciesRequested = 0x10F,
+    },
+};
